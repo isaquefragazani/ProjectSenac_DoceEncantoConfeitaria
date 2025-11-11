@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Encanto</title>
+    <style>
+        /* ===== ESTILOS GERAIS ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #fff5f7;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-image: url('imagens/fundo-header.jpg');
+            background-size: cover;
+            background-position: center;
+            text-align: center;
+            color: white;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.4);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        header a {
+            display: inline-block;
+            margin-top: 20px;
+            background-color: #ff7fa0;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        header a:hover {
+            background-color: #ffb6c1;
+        }
+
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        section h2 {
+            color: #b30059;
+            margin-bottom: 20px;
+        }
+
+        section p {
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        .produtos img {
+            width: 280px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            margin: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .produtos img:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            background-color: #b30059;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+
+        footer a {
+            color: #ffeef4;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Bem-vindo à Doce Encanto 🍰</h1>
+        <p>Transformamos amor, arte e sabor em experiências inesquecíveis.</p>
+        <a href="#">Peça o seu bolo</a>
+    </header>
+
+    <section>
+        <h2>Sobre Nós</h2>
+        <p>Somos apaixonados pela confeitaria artesanal. Nossos bolos e doces são preparados com ingredientes selecionados e um toque de criatividade.</p>
+    </section>
+
+    <section class="produtos">
+        <h2>Nossos Produtos</h2>
+
+        <div>
+            <img src="img/bolo-artesanal.jpg" alt="Bolo artesanal">
+            <p>Bolos personalizados — feitos sob encomenda com o sabor e o design que você desejar.</p>
+        </div>
+
+        <div>
+            <img src="img/cupcakes.jpg" alt="Cupcakes artesanais">
+            <p>Cupcakes e docinhos — pequenos no tamanho, gigantes no sabor e na delicadeza.</p>
+        </div>
+
+        <div>
+            <img src="img/tortas.jpg" alt="Tortas e sobremesas">
+            <p>Tortas e sobremesas — receitas exclusivas que encantam o paladar e o olhar.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Entre em contato e peça já seu doce personalizado 💕</p>
+        <a href="#">@DoceEncanto</a>
+    </footer>
+</body>
+</html>
